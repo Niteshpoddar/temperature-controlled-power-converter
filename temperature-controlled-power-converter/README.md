@@ -1,4 +1,5 @@
 # Temperature-Controlled Closed-Loop Power Conversion System
+(Status: Temperature control — built & tested. Buck/boost power-conversion control — firmware/simulation only, not hardware-validated)
 
 Arduino-based embedded control project combining **temperature regulation** with an **extended closed-loop DC power-conversion controller**.
 
