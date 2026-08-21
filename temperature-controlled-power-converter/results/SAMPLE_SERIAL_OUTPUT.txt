@@ -1,0 +1,6 @@
+Example format only — not physical measurement data.
+
+Vout=11.72V, Target=12.00V, PWM=43%, Temp=28.4C, SetTemp=30.0C, Heater=ON, Cooler=OFF
+Vout=11.91V, Target=12.00V, PWM=45%, Temp=29.2C, SetTemp=30.0C, Heater=ON, Cooler=OFF
+Vout=12.02V, Target=12.00V, PWM=44%, Temp=30.1C, SetTemp=30.0C, Heater=OFF, Cooler=OFF
+Vout=12.00V, Target=12.00V, PWM=44%, Temp=31.0C, SetTemp=30.0C, Heater=OFF, Cooler=ON
