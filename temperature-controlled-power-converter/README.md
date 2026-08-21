@@ -144,12 +144,7 @@ temperature-controlled-power-converter/
 └── .gitignore
 ```
 
-## Resume-ready description
 
-**Temperature-Controlled Closed-Loop Power Conversion System**  
-Developed an Arduino-based temperature and power-control system using LM35 sensing, relay-driven heater/fan control, I2C LCD monitoring, PWM-based MOSFET-driver control and resistor-divider ADC feedback. Implemented a PI feedback loop for output-voltage regulation and high-frequency Timer1 PWM generation.
-
-Use this wording only for the functions you can explain and substantiate in an interview; label the buck/boost portion as an extension if it was not physically validated.
 
 ## Safety
 
